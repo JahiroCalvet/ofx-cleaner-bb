@@ -1,0 +1,565 @@
+OFXHEADER:100
+DATA:OFXSGML
+VERSION:102
+SECURITY:NONE
+ENCODING:UTF-8
+CHARSET:NONE
+COMPRESSION:NONE
+OLDFILEUID:NONE
+NEWFILEUID:NONE
+
+
+<OFX>
+  <SIGNONMSGSRSV1>
+   <SONRS>
+    <STATUS>
+      <CODE>0</CODE>
+      <SEVERITY>INFO</SEVERITY>
+    </STATUS>
+    <DTSERVER>20260101144749[-3:BRT]</DTSERVER>
+    <LANGUAGE>POR</LANGUAGE>
+    <FI>
+     <ORG>Banco do Brasil</ORG>
+     <FID>1</FID>
+    </FI>
+   </SONRS>
+  </SIGNONMSGSRSV1>
+  <BANKMSGSRSV1>
+    <STMTTRNRS>
+      <TRNUID>1</TRNUID>
+        <STATUS>
+        <CODE>0</CODE>
+        <SEVERITY>INFO</SEVERITY>
+       </STATUS>
+      <STMTRS>
+        <CURDEF>BRL</CURDEF>
+        <BANKACCTFROM>
+          <BANKID>1</BANKID>
+          <BRANCHID>1138</BRANCHID>
+          <ACCTID>9462</ACCTID>
+          <ACCTTYPE>CHECKING</ACCTTYPE>
+        </BANKACCTFROM>
+        <BANKTRANLIST>
+            <DTSTART>20250131000000[-3:BRT]</DTSTART>
+            <DTEND>20260101144749[-3:BRT]</DTEND>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>20241230000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>10907.75</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo Anterior</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250102000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-220.00</TRNAMT>
+              <FITID>601.578.000.722.650</FITID>
+              <NAME>Transferência enviada</NAME>
+              <MEMO>01/01 12:03 FERNANDA OLIVEIRA SILVA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250102000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-2000.00</TRNAMT>
+              <FITID>10.201</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>01/01 12:01 RICARDO SANTOS SOUZA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250102000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-27.97</TRNAMT>
+              <FITID>10.202</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>01/01 12:37 LUCAS GOMES FERREIRA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250102000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-430.73</TRNAMT>
+              <FITID>43.304</FITID>
+              <NAME>Pagto Energia Elétrica</NAME>
+              <MEMO>AMPLA (ANTIGA CERJ)</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250102000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-279.08</TRNAMT>
+              <FITID>49.563</FITID>
+              <NAME>Pagamento Fatura de Água</NAME>
+              <MEMO>AGUA </MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>7949.97</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>20250103000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>20798.11</TRNAMT>
+              <FITID>33.080.418</FITID>
+              <NAME>Proventos TED</NAME>
+              <MEMO>033 1533    34771670749 BEATRIZ COSTA LIMA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>28748.08</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>20250106000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>200.00</TRNAMT>
+              <FITID>434.900.000.008.851</FITID>
+              <NAME>Transferência Periódica</NAME>
+              <MEMO>06/01 JULIANA ALMEIDA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250106000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-997.63</TRNAMT>
+              <FITID>543.932</FITID>
+              <NAME>Compra com Cartão</NAME>
+              <MEMO>05/01 12:12 SUPERMERCADOS MUN</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250106000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-800.00</TRNAMT>
+              <FITID>5.990.000.699.516</FITID>
+              <NAME>Saque dinheiro Banco 24h</NAME>
+              <MEMO>05/01 12:14 MUNDIAL  I_</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>27150.45</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250107000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-2000.00</TRNAMT>
+              <FITID>10.701</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>07/01 17:09 RICARDO SANTOS SOUZA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>25150.45</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250108000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-2461.28</TRNAMT>
+              <FITID>18.524</FITID>
+              <NAME>CASSI</NAME>
+              <MEMO>CASSI FAMILIA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>23089.17</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250110000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-32.99</TRNAMT>
+              <FITID>11.001</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>10/01 20:46 PAULO HENRIQUE BARBOSA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250110000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-302.54</TRNAMT>
+              <FITID>16.458</FITID>
+              <NAME>BB Seguro Auto</NAME>
+              <MEMO>SEGURO AUTO BB/MAPFRE</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>22753.64</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250113000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-268.00</TRNAMT>
+              <FITID>11.301</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>12/01 12:02 Gurgelmix Maquinas E Ferra</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250113000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-3068.37</TRNAMT>
+              <FITID>42.956.623</FITID>
+              <NAME>Pagto cartão crédito</NAME>
+              <MEMO>CARTAO PETROBRAS</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250113000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-71.24</TRNAMT>
+              <FITID>40.925</FITID>
+              <NAME>Vivo Celular</NAME>
+              <MEMO>VIVO MOVEL - RJ</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>17346.03</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250114000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-12.00</TRNAMT>
+              <FITID>11.401</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>14/01 12:13 GABRIEL MARTINS ROCHA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250114000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-349.03</TRNAMT>
+              <FITID>11.402</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>14/01 18:17 THIAGO NUNES PINTO</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>16985.00</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250115000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-300.00</TRNAMT>
+              <FITID>601.578.000.722.650</FITID>
+              <NAME>Transferência enviada</NAME>
+              <MEMO>15/01 22:21 FERNANDA OLIVEIRA SILVA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250115000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-1618.71</TRNAMT>
+              <FITID>11.501</FITID>
+              <NAME>Pagamento de Boleto</NAME>
+              <MEMO>UNIMED S GONCALO  LTDA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250115000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-78.10</TRNAMT>
+              <FITID>11.502</FITID>
+              <NAME>Pagamento de Boleto</NAME>
+              <MEMO>MINISTERIO DA JUSTICA - DPTO.</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250115000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-78.08</TRNAMT>
+              <FITID>11.806</FITID>
+              <NAME>Pagamento Pedágio</NAME>
+              <MEMO>SEM PARAR</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>14910.11</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250116000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-700.00</TRNAMT>
+              <FITID>11.601</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>16/01 18:05 Clinica Geral E Intensiva</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>14210.11</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250117000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-571.14</TRNAMT>
+              <FITID>11.701</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>17/01 08:10 Pix Marketplace</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250117000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-47.00</TRNAMT>
+              <FITID>11.702</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>17/01 08:47 PATRICIA ARAUJO SOUZA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250117000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-26.50</TRNAMT>
+              <FITID>11.703</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>17/01 20:28 PATRICIA ARAUJO SOUZA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250117000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-22.99</TRNAMT>
+              <FITID>11.704</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>17/01 21:33 PATRICIA ARAUJO SOUZA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>13542.48</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250120000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-175.00</TRNAMT>
+              <FITID>12.001</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>18/01 21:23 CAMILA MENDES FARIA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250120000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-1276.24</TRNAMT>
+              <FITID>12.002</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>19/01 21:05 JULIANA ALMEIDA CASTRO</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250120000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-1500.00</TRNAMT>
+              <FITID>12.003</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>20/01 16:37 RICARDO SANTOS SOUZA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>10867.48</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>20250121000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>1000.00</TRNAMT>
+              <FITID>211.038.539.823.942</FITID>
+              <NAME>Pix - Recebido</NAME>
+              <MEMO>21/01 10:38 00009065420738 JULIANA ALMEIDA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250121000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-300.00</TRNAMT>
+              <FITID>12.101</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>21/01 16:19 THIAGO NUNES PINTO</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>11567.48</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>20250122000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>100.00</TRNAMT>
+              <FITID>601.578.000.722.650</FITID>
+              <NAME>Transferência recebida</NAME>
+              <MEMO>22/01 12:07 FERNANDA OLIVEIRA SILVA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>20250122000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>200.00</TRNAMT>
+              <FITID>221.937.318.663.022</FITID>
+              <NAME>Pix - Recebido</NAME>
+              <MEMO>22/01 19:37 00009065420738 JULIANA ALMEIDA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>11867.48</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250124000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-5.00</TRNAMT>
+              <FITID>133.826</FITID>
+              <NAME>Compra com Cartão</NAME>
+              <MEMO>24/01 09:23  PARK LTDA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250124000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-100.00</TRNAMT>
+              <FITID>5.499.500.232.016</FITID>
+              <NAME>Saque dinheiro Banco 24h</NAME>
+              <MEMO>24/01 08:57 SHOP ICARAI II_</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250124000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-864.05</TRNAMT>
+              <FITID>12.401</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>24/01 10:56 Pneustore Com Br</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>10898.43</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>20250127000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>2000.00</TRNAMT>
+              <FITID>270.952.406.986.192</FITID>
+              <NAME>Pix - Recebido</NAME>
+              <MEMO>27/01 09:52 00009065420738 JULIANA ALMEIDA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>20250127000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>125.00</TRNAMT>
+              <FITID>434.900.000.008.851</FITID>
+              <NAME>Mesada</NAME>
+              <MEMO>27/01 JULIANA ALMEIDA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250127000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-5.00</TRNAMT>
+              <FITID>157.293</FITID>
+              <NAME>Compra com Cartão</NAME>
+              <MEMO>27/01 15:54  PARK LTDA</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250127000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-250.00</TRNAMT>
+              <FITID>602.948.000.211.106</FITID>
+              <NAME>Transferência enviada</NAME>
+              <MEMO>25/01 19:35 MARCELO RIBEIRO FILHO</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250127000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-1800.00</TRNAMT>
+              <FITID>12.701</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>26/01 15:54 home</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>2768.43</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250129000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-483.76</TRNAMT>
+              <FITID>12.901</FITID>
+              <NAME>Pagamento de Impostos</NAME>
+              <MEMO>PMN - IPTU/ISS/ITBIM</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250129000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-281.29</TRNAMT>
+              <FITID>12.902</FITID>
+              <NAME>Pix - Enviado</NAME>
+              <MEMO>29/01 17:34 Departamento De Transito D</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>CREDIT</TRNTYPE>
+              <DTPOSTED>00021130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>2003.38</TRNAMT>
+              <FITID></FITID>
+              <NAME>Saldo do dia</NAME>
+              <MEMO></MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-220.00</TRNAMT>
+              <FITID>6.472.600.404.916</FITID>
+              <NAME>Saque dinheiro Banco 24h</NAME>
+              <MEMO>30/01 12:50 LC GLAMOUR</MEMO>
+            </STMTTRN>
+            <STMTTRN>
+              <TRNTYPE>DEBIT</TRNTYPE>
+              <DTPOSTED>20250130000000[-3:BRT]</DTPOSTED>
+              <TRNAMT>-351.07</TRNAMT>
+              <FITID>49.563</FITID>
+              <NAME>Pagamento Fatura de Água</NAME>
+              <MEMO>AGUA DE </MEMO>
+            </STMTTRN>
+      </BANKTRANLIST>
+      <LEDGERBAL>
+        <BALAMT>1432.31</BALAMT>
+        <DTASOF>20250131000000[-3:BRT]</DTASOF>
+      </LEDGERBAL>
+    </STMTRS>
+    </STMTTRNRS>
+  </BANKMSGSRSV1>
+</OFX>
