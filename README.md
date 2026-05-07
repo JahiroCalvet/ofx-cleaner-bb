@@ -1,5 +1,6 @@
 # OFX Cleaner — Brazilian Bank Statement Sanitizer
 
+
 > **Clean and analyze OFX bank statement files**  
 > Desktop app built with Python + Tkinter · Trilingual (PT / EN / ES)
 
